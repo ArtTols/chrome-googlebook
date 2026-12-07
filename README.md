@@ -5,4 +5,4 @@ Learn more: https://www.androidauthority.com/chrome-for-android-with-extensions-
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b80dc045-6c87-4946-af72-bf8b29f1b818" />
 
-fork!
+fork! made just to make the name shorter :)
